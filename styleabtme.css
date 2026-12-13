@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-shadow: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    height: 100px;
+    display: flex;
+    justify-content: right;
+    align-items: flex-start;
+    padding-bottom: 15px;
+    border-bottom: 2px solid black;
+    
+}
+
+.btn{
+    position: relative;
+    padding: 15px 40px;
+    font-size: 40px;
+    color: black;
+    background: transparent;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.btn::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: #00f7ff;
+    z-index: -1;
+    transition: 0.4s;
+}
+
+.bt:hover::before{
+    left: 0;
+}
+
+.btn:hover{
+    color: #020617;
+    box-shadow: 0 0 15px #00f7ff, 0 0 30px #00f7ff;
+}
+
+h1 {
+    position: absolute;
+    top: 170px;
+    left: 25%;
+    margin: 0;
+    font-size: 40px;
+}
+
+.edinfo {
+    width: 35vh;
+    height: 23vh;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    overflow-y: auto;
+    background-color: transparent;
+    position: absolute;
+    top: 27%;
+    left: 25%;
+    margin: 0;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    box-sizing: border-box;
+
+}
+.edinfo {
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+p{
+    background:transparent;
+    font-size: 2.3vh;
+    top:15%;
+}
+
+.education{
+    position: absolute;
+    top: 20%;
+    left: 30%;
+    font-size:3vh;
+    background: transparent;
+}
+
+.specs{
+    position: absolute;
+    top: 20%;
+    left: 59%;
+    font-size:3vh;
+    background: transparent;
+}
+
+.desc{
+    position: absolute;
+    top: 54%;
+    left: 30%;
+    font-size:3vh;
+    background: transparent;
+}
+
+.known {
+    width: 35vh;
+    height: 23vh;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    overflow-y: auto;
+    background-color: transparent;
+    position: absolute;
+    top: 27%;
+    left: 55%;
+    margin: 0;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    box-sizing: border-box;
+
+}
+.known {
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.code{
+    background: transparent;
+    font-size: 2.3vh;
+    top: 10%;
+    left: 20%;
+}
+
+.lang{
+    position: absolute;
+    top: 45%;
+}
+
+.type, .langt{
+    background: transparent;
+    position:absolute;
+    top:25%;
+}
+
+span{
+    background: transparent;
+}
+
+.abtme {
+    width: 35vh;
+    height: 23vh;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    overflow-y: auto;
+    background-color: transparent;
+    position: absolute;
+    top: 60%;
+    left: 25%;
+    margin: 0;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    box-sizing: border-box;
+
+}
+.abtme {
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.abtme::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.abtme::-webkit-scrollbar {
+    width: 8px;
+}
+
+.abtme::-webkit-scrollbar-thumb {
+    background: gray;
+    border-radius: 10px;
+}

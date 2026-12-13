@@ -1,0 +1,113 @@
+.scratch{
+    position: absolute;
+    left: 30%;
+    top: 45%;
+    font-size: 20px;
+    border: 2px solid, black;
+    border-radius: 10px;
+    padding: 15px 40px;
+    text-decoration: none;
+    color:black;;
+}
+
+h1{
+    position: absolute;
+    left: 5%;
+    top: 20%;
+    background: transparent;
+    font-size: 3vh;
+}
+
+h2{
+    position: absolute;
+    left: 5%;
+    top: 35%;
+    background: transparent;
+    font-size: 3vh;
+}
+
+h3{
+    position: absolute;
+    left: 5%;
+    top: 65%;
+    background: transparent;
+    font-size: 3vh;
+}
+
+.calendar{
+    position: fixed;
+    left: 30%;
+    top: 80%;
+    font-size: 20px;
+    border: 2px solid, black;
+    border-radius: 10px;
+    padding: 15px 40px;
+    color:black;
+    text-decoration: none;
+}
+
+.calendar {
+    background-color: rgb(165, 165, 165);
+    color: Black;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 10px;
+    border:2px solid, black;
+    position: absolute;
+    margin: 0;
+    font-size: 30px;
+}
+
+.calendar::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(194, 192, 192, 0.336);
+    z-index: 1;
+    transition: 2s;
+    border-radius:10px;
+    pointer-events: none;
+}
+.calendar:hover::before{
+    left: 0;
+}
+.calendar:hover{
+    color: #020617;
+    box-shadow: 0 0 15px #00f7ff, 0 0 30px #00f7ff;
+}
+
+.scratch {
+    background-color: rgb(165, 165, 165);
+    color: Black;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 10px;
+    border:2px solid, black;
+    position: absolute;
+    margin: 0;
+    font-size: 30px;
+}
+
+.scratch::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(194, 192, 192, 0.336);
+    z-index: 1;
+    transition: 2s;
+    border-radius:10px;
+    pointer-events: none;
+}
+.scratch:hover::before{
+    left: 0;
+}
+.scratch:hover{
+    color: #020617;
+    box-shadow: 0 0 15px #00f7ff, 0 0 30px #00f7ff;
+}
